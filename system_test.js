@@ -1,0 +1,1 @@
+console.log("Medtech lab system: ready for deployement");

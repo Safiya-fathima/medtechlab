@@ -1,0 +1,9 @@
+1. Backend development
+
+i want to learn how backend development works , apis, serves and databases so i can c;early explain and build the logic which powers applicaitions
+
+2. Projects
+i want to create small projects like task manager, login system so i can apply what i have larned and develop backedna nd coding skills
+
+3. Deployment and security
+I want to learn how to deploy backed and learn the basics of securing data and user infos
